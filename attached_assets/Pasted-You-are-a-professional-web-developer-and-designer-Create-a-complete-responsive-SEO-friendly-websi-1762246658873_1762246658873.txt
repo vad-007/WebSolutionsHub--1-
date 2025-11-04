@@ -1,0 +1,53 @@
+You are a professional web developer and designer. Create a complete, responsive, SEO-friendly website using HTML, CSS, and minimal JavaScript.
+
+Purpose: The website is for a Gupta general store that provides all types of daily-use items (grocery, toiletries, packaged food, cleaning supplies, and household essentials) — except vegetables and fruits. The goal is to showcase products and attract business partnerships with nearby retailers.
+
+Requirements:
+
+Design a clean, modern, and welcoming layout with colors like white, light grey, and blue accents for trust and simplicity.
+
+Include these main sections:
+
+Home Page:
+
+A hero section with a banner image representing a Gupta general store or daily essentials.
+
+Business name Gupta General Store and tagline “Your One-Stop Shop for Everyday Essentials”.
+
+A Call-to-Action (CTA) button such as “Partner with Us” or “Get in Touch.”
+
+About Us:
+
+A short description about the store’s mission, service quality, and how it helps local retailers.
+
+Products/Services:
+
+Display 6–8 product categories such as “Groceries,” “Toiletries,” “Packaged Food,” “Snacks & Beverages,” “Home Cleaning,” “Personal Care,” and “Stationery.”
+
+Each category should have an image placeholder, title, and short description.
+
+Testimonials:
+
+Include 2–3 sample testimonials from happy customers or nearby retailers.
+
+Contact Section:
+
+A simple contact form (Name, Email, Message).
+
+Contact details like phone number, email, and address placeholders.
+
+Footer:
+
+Add social media icons (Facebook, Instagram, WhatsApp).
+
+Include a copyright note and business email.
+
+Ensure the website is mobile-friendly and responsive across devices.
+
+Use semantic HTML5 tags (header, main, section, footer).
+
+Add basic SEO elements: page title, meta description, and image alt tags.
+
+Include light hover effects or smooth scrolling for a modern user experience.
+
+The code should be provided as a single HTML file (with embedded CSS and JavaScript) that can run directly in a browser.
