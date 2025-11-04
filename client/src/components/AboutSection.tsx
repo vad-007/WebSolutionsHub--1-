@@ -1,5 +1,5 @@
 import { CheckCircle2 } from "lucide-react";
-import aboutImage from "@assets/generated_images/Store_exterior_about_section_9f9b0f7c.png";
+import aboutImage from "@assets/generated_images/Gupta_General_Store_exterior_2f460950.png";
 
 export default function AboutSection() {
   const values = [
